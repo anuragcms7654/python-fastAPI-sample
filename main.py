@@ -12,6 +12,7 @@ app = FastAPI(
 
 
 products = [
+    {"id": 0, "name": "Smartphone", "price": 30000, "category": "Electronics"},    
     {"id": 1, "name": "Laptop", "price": 55000, "category": "Electronics"},
     {"id": 2, "name": "Headphones", "price": 2000, "category": "Electronics"},
     {"id": 3, "name": "Coffee Mug", "price": 300, "category": "Kitchen"},
